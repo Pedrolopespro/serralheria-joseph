@@ -47,7 +47,11 @@ export const metadata: Metadata = {
   },
   robots: { index: true, follow: true },
   icons: {
-    icon: "/logos/logo-icone.png",
+    icon: [
+      { url: "/logos/logo-icone.svg", type: "image/svg+xml" },
+      { url: "/logos/logo-icone.png", type: "image/png", sizes: "512x512" },
+    ],
+    shortcut: "/favicon.ico",
     apple: "/logos/logo-avatar.png",
   },
 };
