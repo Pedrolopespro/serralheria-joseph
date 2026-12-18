@@ -39,18 +39,18 @@ export function Header() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             className="logo--claro"
-            src="/logos/logo-horizontal-claro.png"
+            src="/logos/logo-horizontal-claro.svg"
             alt={`${site.name} — ${site.tagline}`}
-            width={600}
-            height={99}
+            width={730}
+            height={290}
           />
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             className="logo--escuro"
-            src="/logos/logo-horizontal.png"
+            src="/logos/logo-horizontal.svg"
             alt={`${site.name} — ${site.tagline}`}
-            width={600}
-            height={99}
+            width={730}
+            height={290}
           />
         </a>
 

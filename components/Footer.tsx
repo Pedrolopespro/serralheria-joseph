@@ -11,10 +11,10 @@ export function Footer() {
           <div className="footer__brand">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/logos/logo-horizontal.png"
+              src="/logos/logo-horizontal.svg"
               alt={`${site.name} — ${site.tagline}`}
-              width={600}
-              height={99}
+              width={730}
+              height={290}
               style={{
                 background: "#fff",
                 borderRadius: 10,

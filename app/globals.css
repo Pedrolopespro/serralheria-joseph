@@ -477,7 +477,7 @@ ol {
 }
 
 .header__logo img {
-  height: 34px;
+  height: 46px;
   width: auto;
   transition: filter var(--dur) var(--ease);
 }

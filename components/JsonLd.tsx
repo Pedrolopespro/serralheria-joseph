@@ -14,8 +14,8 @@ export function JsonLd() {
     url: site.url,
     telephone: site.phoneTel,
     email: site.email,
-    image: `${site.url}/logos/logo-horizontal.png`,
-    logo: `${site.url}/logos/logo-horizontal.png`,
+    image: `${site.url}/logos/logo-horizontal.svg`,
+    logo: `${site.url}/logos/logo-horizontal.svg`,
     address: {
       "@type": "PostalAddress",
       addressLocality: site.city,
