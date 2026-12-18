@@ -9,3 +9,5 @@ next-env.d.ts
 
 _originais/
 .vercel/
+.vercel
+.env*

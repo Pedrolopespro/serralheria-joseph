@@ -1,21 +1,30 @@
 import { differentiators } from "@/lib/site";
 import { CheckIcon } from "./Icons";
-import Image from "next/image";
+
+const INSTAGRAM_POST = "https://www.instagram.com/p/DM813GgSaIb/";
 
 export function Differentiators() {
   return (
     <section className="section" id="diferenciais">
       <div className="shell diffs">
         <div className="diffs__media">
-          <div className="diffs__photo">
-            <Image
-              src="/fotos/oficina-grade.webp"
-              alt="Serralheiro moldando uma peça de metal em brasa sobre a bigorna, na oficina"
-              width={1100}
-              height={734}
-              sizes="(max-width: 979px) 360px, 380px"
+          <div className="diffs__video">
+            <iframe
+              src={`${INSTAGRAM_POST}embed/`}
+              title="Vídeo da Serralheria Joseph no Instagram"
               loading="lazy"
+              allow="encrypted-media; fullscreen; picture-in-picture"
+              allowFullScreen
+              referrerPolicy="strict-origin-when-cross-origin"
             />
+            <a
+              className="diffs__video-link"
+              href={INSTAGRAM_POST}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver no Instagram
+            </a>
           </div>
         </div>
 
