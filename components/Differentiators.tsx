@@ -1,30 +1,22 @@
 import { differentiators } from "@/lib/site";
 import { CheckIcon } from "./Icons";
 
-const INSTAGRAM_POST = "https://www.instagram.com/p/DM813GgSaIb/";
-
 export function Differentiators() {
   return (
     <section className="section" id="diferenciais">
       <div className="shell diffs">
         <div className="diffs__media">
           <div className="diffs__video">
-            <iframe
-              src={`${INSTAGRAM_POST}embed/`}
-              title="Vídeo da Serralheria Joseph no Instagram"
-              loading="lazy"
-              allow="encrypted-media; fullscreen; picture-in-picture"
-              allowFullScreen
-              referrerPolicy="strict-origin-when-cross-origin"
-            />
-            <a
-              className="diffs__video-link"
-              href={INSTAGRAM_POST}
-              target="_blank"
-              rel="noopener noreferrer"
+            <video
+              controls
+              playsInline
+              preload="none"
+              poster="/videos/joseph-obra-capa.webp"
+              aria-label="Vídeo da Serralheria Joseph: serviço em obra"
             >
-              Ver no Instagram
-            </a>
+              <source src="/videos/joseph-obra.mp4" type="video/mp4" />
+              Seu navegador não reproduz este vídeo.
+            </video>
           </div>
         </div>
 
