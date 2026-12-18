@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="99" viewBox="0 0 600 99">
+  <rect x="0" y="0" width="99" height="99" rx="18" fill="#FFC400"/>
+  <path d="M30 22h46v12H59v31c0 14-9 22-24 22-8 0-15-2-20-6l6-11c3 2 7 4 11 4 6 0 9-3 9-9V34H30z" fill="#111111"/>
+  <text x="120" y="46" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="38" letter-spacing="2" fill="#111111">SERRALHERIA</text>
+  <text x="120" y="86" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="38" letter-spacing="6" fill="#B8860B">JOSEPH</text>
+</svg>

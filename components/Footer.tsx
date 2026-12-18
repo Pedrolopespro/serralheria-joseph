@@ -1,0 +1,77 @@
+import { areas, nav, services, site } from "@/lib/site";
+import { WhatsAppLink } from "./WhatsAppLink";
+
+export function Footer() {
+  const year = new Date().getFullYear();
+
+  return (
+    <footer className="footer">
+      <div className="shell">
+        <div className="footer__grid">
+          <div className="footer__brand">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logos/logo-horizontal.png"
+              alt={`${site.name} — ${site.tagline}`}
+              width={600}
+              height={99}
+              style={{
+                background: "#fff",
+                borderRadius: 10,
+                padding: "8px 12px",
+              }}
+            />
+            <p>
+              {site.tagline} em {site.city} e região. Portões, grades, escadas
+              e coberturas metálicas para casas e empresas.
+            </p>
+          </div>
+
+          <div>
+            <h3>Navegação</h3>
+            <ul className="footer__links">
+              {nav.map((item) => (
+                <li key={item.href}>
+                  <a href={item.href}>{item.label}</a>
+                </li>
+              ))}
+              <li>
+                <WhatsAppLink botao="footer_nav">Orçamento</WhatsAppLink>
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Contato</h3>
+            <ul className="footer__links">
+              <li>
+                <WhatsAppLink botao="footer_contato">
+                  WhatsApp {site.phoneDisplay}
+                </WhatsAppLink>
+              </li>
+              <li>
+                <a href={`tel:${site.phoneTel}`}>Ligar {site.phoneDisplay}</a>
+              </li>
+              <li>
+                {site.city} — {site.state}
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div className="footer__bottom">
+          <p>
+            © {year} {site.name}. Todos os direitos reservados.
+          </p>
+          <p>
+            {services
+              .slice(0, 4)
+              .map((s) => s.title)
+              .join(" · ")}{" "}
+            · {areas[0]} · {areas[2]}
+          </p>
+        </div>
+      </div>
+    </footer>
+  );
+}
